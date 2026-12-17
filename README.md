@@ -16,7 +16,7 @@
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
 
 # 💫 About Me:
-Hi, I'm gembrkoekje, a software development student focused on building practical skills in web development using HTML, CSS, JavaScript, PHP, and SQL.<br><br>I enjoy working on real projects, whether that's building full web applications, setting up Docker environments, or managing code with Git. My goal is to grow as a developer and gain hands-on experience that goes beyond the classroom.<br><br>Outside of coding, I'm into PC gaming and hardware. I game on an RTX 4070 Super with a 1440p 180Hz monitor, and I play everything from Assassin's Creed to horror games with friends.
+Hi, I'm gembrkoekje, a software development student focused on building practical skills in web development using HTML, CSS, JavaScript, PHP, and SQL.<br><br>I enjoy working on real projects, whether that's building full web applications, setting up Docker environments, or managing code with Git. My goal is to grow as a developer and gain hands-on experience that goes beyond the classroom.
 
 ---
 [![](https://komarev.com/ghpvc/?username=gembrkoekje&icon=0&color=1)](https://visitcount.itsvg.in)
